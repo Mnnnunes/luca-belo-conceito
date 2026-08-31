@@ -1,7 +1,7 @@
-# Correção de imagens quebradas
+# Diagnóstico de imagens quebradas em produção
 
-- [x] Auditar todas as referências de imagens em componentes e HTML.
-- [x] Verificar quais URLs ou arquivos não existem e quais não entram no build.
-- [x] Corrigir somente referências inválidas, sem alterar design ou conteúdo.
-- [x] Executar `pnpm run build` e confirmar a saída sem erros de imagem.
-- [x] Validar visualmente o carregamento das imagens na página.
+- [x] Identificar cada URL de imagem usada pelo código e pelo HTML.
+- [x] Confirmar quais arquivos existem no projeto e quais retornam erro no ambiente de produção.
+- [x] Remover referências internas ou inválidas e apontar somente para imagens válidas do projeto.
+- [x] Executar o build e validar cada imagem da saída final.
+- [x] Salvar checkpoint da correção de imagens.
