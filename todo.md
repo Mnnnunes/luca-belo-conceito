@@ -1,7 +1,7 @@
-# Diagnóstico de imagens quebradas em produção
+# Restauração das imagens originais
 
-- [x] Identificar cada URL de imagem usada pelo código e pelo HTML.
-- [x] Confirmar quais arquivos existem no projeto e quais retornam erro no ambiente de produção.
-- [x] Remover referências internas ou inválidas e apontar somente para imagens válidas do projeto.
-- [x] Executar o build e validar cada imagem da saída final.
-- [x] Salvar checkpoint da correção de imagens.
+- [x] Localizar os cinco arquivos/URLs originais e comparar com as referências atuais.
+- [x] Confirmar a origem correta de inclusão no Vite sem trocar o conteúdo visual.
+- [x] Restaurar somente as referências originais no código.
+- [x] Executar o build e verificar que as mesmas imagens entram na saída final.
+- [x] Validar carregamento e salvar checkpoint da restauração.

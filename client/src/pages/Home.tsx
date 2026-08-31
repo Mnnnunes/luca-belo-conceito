@@ -18,11 +18,11 @@ import {
 } from "lucide-react";
 
 const ASSETS = {
-  hero: "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=1800&q=88",
-  editorial: "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1200&q=88",
-  detail: "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1200&q=88",
-  space: "https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=1600&q=88",
-  mark: "https://cdn.jsdelivr.net/npm/lucide-static@0.468.0/icons/waves.svg",
+  hero: "https://files.manuscdn.com/user_upload_by_module/session_file/310519663911480749/jzqhrAtqBDSoKFqV.jpg",
+  editorial: "https://files.manuscdn.com/user_upload_by_module/session_file/310519663911480749/YylrpJFCfwqxoFiO.jpg",
+  detail: "https://files.manuscdn.com/user_upload_by_module/session_file/310519663911480749/oOrKfPXNHAtczxQa.jpg",
+  space: "https://files.manuscdn.com/user_upload_by_module/session_file/310519663911480749/FTcUUXaJEWjDUnOD.jpg",
+  mark: "https://files.manuscdn.com/user_upload_by_module/session_file/310519663911480749/xMBKNQFdSzsIdaas.png",
 };
 
 const CONTACT = {
