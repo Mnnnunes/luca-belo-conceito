@@ -18,11 +18,11 @@ import {
 } from "lucide-react";
 
 const ASSETS = {
-  hero: "/manus-storage/luca-hero_ea1c2bd7.jpg",
-  editorial: "/manus-storage/luca-editorial-v2_f83fba2b.jpg",
-  detail: "/manus-storage/luca-detail-v2_e80a89d9.jpg",
-  space: "/manus-storage/luca-space-v2_61fb4885.jpg",
-  mark: "/manus-storage/luca-mark_bfec04a4.png",
+  hero: "/manus-storage/luca-hero_ebd81fd5.jpg",
+  editorial: "/manus-storage/luca-editorial-v2_cc7da762.jpg",
+  detail: "/manus-storage/luca-detail-v2_6562e55a.jpg",
+  space: "/manus-storage/luca-space-v2_20eebfd0.jpg",
+  mark: "/manus-storage/luca-mark_1180d9a1.png",
 };
 
 const CONTACT = {

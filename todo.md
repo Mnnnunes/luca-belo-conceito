@@ -1,8 +1,7 @@
-# Correção Vercel 404 — checklist técnico
+# Correção de imagens quebradas
 
-- [x] Auditar package.json, vite.config.ts, template.json, vercel.json e referências a public/server.
-- [x] Confirmar o diretório raiz e a saída efetiva do build.
-- [x] Corrigir apenas configuração de deploy, scripts ou metadados necessários.
-- [x] Executar `pnpm run build` e confirmar `dist/index.html` em minúsculas.
-- [x] Validar que a raiz `/` serve a página estática e que não há rewrite incorreto.
-- [x] Salvar checkpoint final com a correção pronta para publicar.
+- [x] Auditar todas as referências de imagens em componentes e HTML.
+- [x] Verificar quais URLs ou arquivos não existem e quais não entram no build.
+- [x] Corrigir somente referências inválidas, sem alterar design ou conteúdo.
+- [x] Executar `pnpm run build` e confirmar a saída sem erros de imagem.
+- [x] Validar visualmente o carregamento das imagens na página.
