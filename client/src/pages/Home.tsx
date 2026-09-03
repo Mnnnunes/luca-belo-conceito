@@ -82,7 +82,7 @@ const gallery = [
   { src: ASSETS.hero, alt: "Perfil de mulher com cachos naturais em movimento", label: "Movimento / densidade / 03", className: "gallery-wide" },
   { src: ASSETS.space, alt: "Interior sofisticado do espaço Luca Belo Conceito", label: "Cuidado / espaço / 04", className: "gallery-space" },
   { src: "https://files.manuscdn.com/user_upload_by_module/session_file/310519663911480749/zxuhXdpatejHsQSK.jfif", alt: "Mulher ruiva com cachos volumosos", label: "Ruivo / presença / 05", className: "" },
-  { src: "https://files.manuscdn.com/user_upload_by_module/session_file/310519663911480749/zpLrYSJnCAvRsAIH.jpg", alt: "Retrato editorial de pessoa loira", label: "Loiro / luz / 06", className: "" },
+  { src: "https://files.manuscdn.com/user_upload_by_module/session_file/310519663911480749/UNdwBjTGwrrtSiNK.jfif", alt: "Mulher loira com cachos volumosos", label: "Loiro / luz / 06", className: "" },
   { src: "https://files.manuscdn.com/user_upload_by_module/session_file/310519663911480749/eMnEsIWBlwQrXbeL.jpg", alt: "Mulher negra com cachos volumosos em retrato editorial", label: "Volume / raiz / 08", className: "" },
   { src: "https://files.manuscdn.com/user_upload_by_module/session_file/310519663911480749/exGWfyhrgBnjjXic.jpg", alt: "Mulher de pele morena com cachos volumosos", label: "Textura / amplitude / 09", className: "" },
   { src: "https://files.manuscdn.com/user_upload_by_module/session_file/310519663911480749/zQxGJbakQeUXquEx.jpg", alt: "Mulher branca com cabelos castanhos cacheados e volumosos", label: "Cachos / presença / 10", className: "" },
