@@ -1,7 +1,7 @@
-# Galeria com diversidade de cachos volumosos
+# Ajuste específico da galeria
 
-- [x] Selecionar fotos públicas estáveis de mulheres de diferentes etnias com cachos volumosos.
-- [x] Acrescentar somente as novas referências à galeria existente.
-- [x] Preservar layout, textos, cores, componentes e animações.
-- [x] Validar URLs e executar o build.
-- [x] Salvar checkpoint da atualização da galeria.
+- [x] Publicar a imagem ruivo.jfif em uma URL estável do projeto.
+- [x] Substituir somente a origem do item “Ruivo / presença”.
+- [x] Remover somente a imagem e o tópico “Clareza / identidade”.
+- [x] Executar o build e validar a nova imagem.
+- [x] Salvar checkpoint da alteração.
