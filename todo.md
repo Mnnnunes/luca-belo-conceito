@@ -1,7 +1,7 @@
-# Troca específica da foto loira
+# Troca do nome da marca
 
-- [x] Publicar a imagem loiro.jfif em uma URL estável.
-- [x] Substituir somente a origem do item “Loiro / luz”.
-- [x] Preservar todas as outras imagens e elementos da página.
-- [x] Executar o build e validar a nova imagem.
+- [x] Localizar todas as ocorrências de “Luca Belo Conceito”.
+- [x] Substituir somente o nome por “Studio Essência”.
+- [x] Preservar imagens, layout, cores, animações e demais textos.
+- [x] Executar o build e confirmar que o nome antigo não aparece mais.
 - [x] Salvar checkpoint da alteração.

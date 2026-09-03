@@ -80,7 +80,7 @@ const gallery = [
   { src: ASSETS.editorial, alt: "Cachos volumosos em retrato editorial", label: "Textura / volume / 01", className: "gallery-tall" },
   { src: ASSETS.detail, alt: "Detalhe de fios cacheados em definição", label: "Definição / fibra / 02", className: "gallery-detail" },
   { src: ASSETS.hero, alt: "Perfil de mulher com cachos naturais em movimento", label: "Movimento / densidade / 03", className: "gallery-wide" },
-  { src: ASSETS.space, alt: "Interior sofisticado do espaço Luca Belo Conceito", label: "Cuidado / espaço / 04", className: "gallery-space" },
+  { src: ASSETS.space, alt: "Interior sofisticado do espaço Studio Essência", label: "Cuidado / espaço / 04", className: "gallery-space" },
   { src: "https://files.manuscdn.com/user_upload_by_module/session_file/310519663911480749/zxuhXdpatejHsQSK.jfif", alt: "Mulher ruiva com cachos volumosos", label: "Ruivo / presença / 05", className: "" },
   { src: "https://files.manuscdn.com/user_upload_by_module/session_file/310519663911480749/UNdwBjTGwrrtSiNK.jfif", alt: "Mulher loira com cachos volumosos", label: "Loiro / luz / 06", className: "" },
   { src: "https://files.manuscdn.com/user_upload_by_module/session_file/310519663911480749/eMnEsIWBlwQrXbeL.jpg", alt: "Mulher negra com cachos volumosos em retrato editorial", label: "Volume / raiz / 08", className: "" },
@@ -145,11 +145,11 @@ export default function Home() {
   return (
     <div className="site-shell">
       <header className={`site-header ${scrolled ? "is-scrolled" : ""}`}>
-        <a className="brand-lockup" href="#inicio" onClick={(event) => scrollToSection(event, "#inicio")} aria-label="Luca Belo Conceito, início">
+        <a className="brand-lockup" href="#inicio" onClick={(event) => scrollToSection(event, "#inicio")} aria-label="Studio Essência, início">
           <img className="brand-mark" src={ASSETS.mark} alt="" />
           <span className="brand-name">
-            Luca Belo
-            <small>Conceito</small>
+            Studio
+            <small>Essência</small>
           </span>
         </a>
 
@@ -172,7 +172,7 @@ export default function Home() {
 
         <div className={`mobile-menu ${menuOpen ? "is-open" : ""}`} id="mobile-menu">
           <div className="mobile-menu-inner">
-            <p className="eyebrow">Navegação / Luca Belo Conceito</p>
+            <p className="eyebrow">Navegação / Studio Essência</p>
             {navigation.map((item, index) => (
               <a key={item.href} href={item.href} onClick={(event) => scrollToSection(event, item.href, () => setMenuOpen(false))}>
                 <span>0{index + 1}</span>
@@ -386,13 +386,13 @@ export default function Home() {
         <div className="container footer-top">
           <a className="brand-lockup footer-brand" href="#inicio" onClick={(event) => scrollToSection(event, "#inicio")}>
             <img className="brand-mark" src={ASSETS.mark} alt="" />
-            <span className="brand-name">Luca Belo<small>Conceito</small></span>
+            <span className="brand-name">Studio<small>Essência</small></span>
           </a>
           <p className="footer-essence">Identidade.<br />Técnica.<br /><em>Beleza.</em></p>
           <div className="footer-nav"><span className="eyebrow">Explorar</span>{navigation.map((item) => <a key={item.href} href={item.href} onClick={(event) => scrollToSection(event, item.href)}>{item.label}</a>)}</div>
           <div className="footer-nav"><span className="eyebrow">Conectar</span><a href={CONTACT.instagramUrl} target="_blank" rel="noreferrer">Instagram</a><a href={CONTACT.whatsappUrl} target="_blank" rel="noreferrer">WhatsApp</a><a href={CONTACT.mapsUrl} target="_blank" rel="noreferrer">[ENDEREÇO]</a></div>
         </div>
-        <div className="container footer-bottom"><span>© 2026 Luca Belo Conceito.</span><span>Todos os direitos reservados.</span><span>Feito para valorizar o que é seu.</span></div>
+        <div className="container footer-bottom"><span>© 2026 Studio Essência.</span><span>Todos os direitos reservados.</span><span>Feito para valorizar o que é seu.</span></div>
       </footer>
 
       <a className="whatsapp-float" href={CONTACT.whatsappUrl} target="_blank" rel="noreferrer" aria-label="Agendar pelo WhatsApp"><MessageCircle size={22} strokeWidth={1.7} /><span>WhatsApp</span></a>
