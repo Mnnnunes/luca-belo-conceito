@@ -1,7 +1,7 @@
-# Restauração das imagens originais
+# Galeria com diversidade de cachos volumosos
 
-- [x] Localizar os cinco arquivos/URLs originais e comparar com as referências atuais.
-- [x] Confirmar a origem correta de inclusão no Vite sem trocar o conteúdo visual.
-- [x] Restaurar somente as referências originais no código.
-- [x] Executar o build e verificar que as mesmas imagens entram na saída final.
-- [x] Validar carregamento e salvar checkpoint da restauração.
+- [x] Selecionar fotos públicas estáveis de mulheres de diferentes etnias com cachos volumosos.
+- [x] Acrescentar somente as novas referências à galeria existente.
+- [x] Preservar layout, textos, cores, componentes e animações.
+- [x] Validar URLs e executar o build.
+- [x] Salvar checkpoint da atualização da galeria.
